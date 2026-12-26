@@ -46,7 +46,8 @@ jobs:
         run: |
           $version = "v1.0.0"
           $repo = "${{ github.repository }}"
-          if (gh release view $version --repo $repo *> $null) {
+          gh release view $version --repo $repo *> $null
+          if ($LASTEXITCODE -eq 0) {
             Write-Host "$version already exists; leaving the published release unchanged."
             exit 0
           }
