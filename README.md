@@ -105,9 +105,9 @@ GitHub Actions builds the x64 standalone executable with the static MSVC runtime
 src/main.cpp                  Diagnostic utility
 CMakeLists.txt                CMake build
 .github/workflows/build.yml   CI and release build
-LICENSE                       MIT license
+LICENSE                       MITNC-1.0 license
 ```
 
 ## License
 
-MIT.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
